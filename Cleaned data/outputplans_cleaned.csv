@@ -1,0 +1,51 @@
+plan_id,plan_name,plan_type,monthly_price,data_limit_gb,voice_minutes,validity_days,ott_included,plan_status
+501,Prepaid Basic 99,Prepaid,99.0,1.0,300,28,No,Active
+502,Prepaid Value 199,Prepaid,199.0,2.0,600,28,No,Active
+503,Prepaid Smart 299,Prepaid,299.0,10.0,1000,28,No,Active
+504,Prepaid Unlimited 499,Prepaid,499.0,100.0,2000,28,No,Active
+505,Prepaid Super 599,Prepaid,599.0,150.0,3000,28,Yes,Active
+506,Postpaid Starter 399,Postpaid,399.0,20.0,500,30,No,Active
+507,Postpaid Plus 699,Postpaid,699.0,50.0,1500,30,No,Active
+508,Postpaid Premium 999,Postpaid,999.0,100.0,3000,30,Yes,Active
+509,Postpaid Elite 1499,Postpaid,1499.0,200.0,5000,30,Yes,Active
+510,Postpaid Business 1999,Postpaid,1999.0,500.0,10000,30,Yes,Active
+511,Broadband Basic 499,Broadband,499.0,200.0,0,30,No,Active
+512,Broadband Pro 799,Broadband,799.0,500.0,0,30,No,Active
+513,Broadband Ultra 1199,Broadband,1199.0,1000.0,0,30,Yes,Active
+514,Broadband Fiber 1599,Broadband,1599.0,0.0,0,30,Yes,Active
+515,Family Plan 999,Family,999.0,100.0,5000,30,No,Active
+516,Family Premium 1499,Family,1499.0,200.0,10000,30,Yes,Active
+517,OTT Bundle 599,Ott Bundle,599.0,75.0,2000,30,Yes,Active
+518,OTT Bundle Plus 899,Ott Bundle,899.0,150.0,3000,30,Yes,Active
+519,Enterprise Basic 2999,Postpaid,2999.0,1000.0,20000,30,Yes,Active
+520,Enterprise Elite 4999,Postpaid,4999.0,5000.0,50000,30,Yes,Active
+521,Prepaid Weekend 49,Prepaid,49.0,0.5,100,7,No,Inactive
+522,Prepaid Daily 19,Prepaid,19.0,0.2,50,1,No,Active
+523,Student Plan 149,Prepaid,149.0,5.0,500,28,No,Active
+524,Senior Citizen 99,Prepaid,99.0,1.0,500,30,No,Active
+525,Night Data Pack 99,Prepaid,99.0,50.0,0,28,No,Active
+526,Roaming Pack 299,Prepaid,299.0,5.0,300,28,No,Active
+527,International Pack 999,Postpaid,999.0,10.0,500,30,No,Active
+528,5G Starter 799,Postpaid,799.0,100.0,2000,30,Yes,Active
+529,5G Max 1299,Postpaid,1299.0,300.0,5000,30,Yes,Active
+530,5G Enterprise 3999,Postpaid,3999.0,2000.0,30000,30,Yes,Active
+531,Prepaid 399 Quarterly,Prepaid,399.0,90.0,6000,84,No,Active
+532,Annual Saver 999,Prepaid,999.0,500.0,18000,365,No,Active
+533,Work From Home 699,Broadband,699.0,750.0,0,30,Yes,Active
+534,Gaming Pack 899,Broadband,899.0,500.0,0,30,No,Active
+535,IoT Business 1499,Postpaid,1499.0,100.0,1000,30,No,Active
+536,Prepaid Lite 79,Prepaid,79.0,0.5,200,28,No,Active
+537,Postpaid Family 2499,Family,2499.0,300.0,15000,30,Yes,Active
+538,OTT Sport 699,Ott Bundle,699.0,100.0,2000,30,Yes,Active
+539,Broadband Starter 349,Broadband,349.0,100.0,0,30,No,Active
+540,Combo Voice Data 349,Prepaid,349.0,30.0,1500,28,No,Active
+541,Flexi Postpaid 549,Postpaid,549.0,30.0,800,30,No,Active
+542,NightOwl 149,Prepaid,149.0,20.0,0,28,No,Active
+543,Corporate 999,Postpaid,999.0,150.0,5000,30,No,Active
+544,Rural Connect 129,Prepaid,129.0,2.0,500,28,No,Active
+545,Tourist Pack 199,Prepaid,199.0,3.0,300,15,No,Active
+546,Prepaid Boost 449,Prepaid,449.0,60.0,2000,28,Yes,Active
+547,Smart Home 1299,Broadband,1299.0,2000.0,0,30,Yes,Active
+548,Budget Postpaid 299,Postpaid,299.0,10.0,300,30,No,Active
+549,Kids Family 799,Family,799.0,50.0,3000,30,Yes,Active
+550,Legacy 99,Prepaid,99.0,0.0,100,28,No,Inactive
